@@ -2,7 +2,7 @@
 layout: api_page
 title: "ProfileSearch"
 description: "ProfileSearch returns data for client, supplier, advisor and other profiles"
-assembly_version: "1.8.4.7"
+assembly_version: "1.8.6.6"
 ---
 
 ProfileSearch returns data for client, supplier, advisor and other profiles.
@@ -92,6 +92,191 @@ Permission Areas: AdvisorProfile, ClientProfile, OtherProfile, SupplierProfile
 | `cardExpDate` | `Date` |  | `card` | 
 | `cardDescription` | `string` | 512 | `card` | 
 | `nameOnCard` | `string` | 64 | `card` | 
+| `personRecNo` | `long` |  | `profile` | 
+| `Person_recNo` | `long` |  | `profile` | 
+| `Person_tagRecNo` | `long` |  | `profile` | 
+| `Person_tagName` | `string` | 64 | `profile` | 
+| `Person_tagValue` | `string` | 1024 | `profile` | 
+| `Person_tags` | `string` |  | `profile` | 
+| `Person_createDateTime` | `DateTimeOffset` |  | `profile` | 
+| `Person_lastModifiedDateTime` | `DateTimeOffset` |  | `profile` | 
+| `Person_name` | `string` | 256 | `profile` | 
+| `Person_uniqueId` | `string` | 64 | `profile` | 
+| `Person_firstName` | `string` | 64 | `profile` | 
+| `Person_middleName` | `string` | 64 | `profile` | 
+| `Person_lastName` | `string` | 64 | `profile` | 
+| `Person_primaryPhone` | `string` | 256 | `profile` | 
+| `Person_primaryPhoneMarketingPermission` | `bool` |  | `profile` | 
+| `Person_primaryEmail` | `string` | 256 | `profile` | 
+| `Person_primaryEmailMarketingPermission` | `bool` |  | `profile` | 
+| `Person_birthdayDay` | `short` |  | `profile` | 
+| `Person_birthdayMonth` | `short` |  | `profile` | 
+| `Person_birthdayYear` | `short` |  | `profile` | 
+| `Person_birthdayNote` | `string` | 256 | `profile` | 
+| `Person_remarks` | `string` | 256 | `profile` | 
+| `Person_cardType` | `short` |  | `profile` | CreditDebit = 1, Loyalty = 2, TravelDocument = 3
+| `Person_cardSubType` | `short` |  | `profile` | 
+| `Person_cardNumber` | `string` | 64 | `card` | 
+| `Person_cardExpDate` | `Date` |  | `card` | 
+| `Person_cardDescription` | `string` | 512 | `card` | 
+| `Person_cardRecNo` | `long` |  | `card` | 
+| `Person_nameOnCard` | `string` | 64 | `card` | 
+| `Person_branchRecNo` | `long` |  | `profile` | 
+| `Person_branchRecName` | `string` | 64 | `profile` | 
+| `Person_advisorProfileRecNo` | `long` |  | `profile` | 
+| `Person_advisorProfileName` | `string` | 256 | `profile` | 
+| `Person_activeStatus` | `short` |  | `profile` | Inactive = 0, Active = 1, Pending = 2
+| `Person_actionRecNo` | `long` |  | `profile` | 
+| `Person_actionItemTriggerIndex` | `short` |  | `profile` | FixedDate = 1, CreateDate = 2, Birthday = 3
+| `Person_actionItemDate` | `Date` |  | `profile` | 
+| `Person_actionItemTriggerFixedDate` | `Date` |  | `profile` | 
+| `Person_actionItemDescription` | `string` |  | `profile` | 
+| `Person_actionItemCompleted` | `DateTimeOffset` |  | `profile` | 
+| `Person_actionItemAssignedToAppUserRecNo` | `long` |  | `profile` | 
+| `Person_actionItemAssignedToAppUserId` | `string` | 64 | `profile` | 
+| `Person_associatedProfileNames` | `string` |  | `profile` | 
+| `Person_associatedProfileRecNo` | `long` |  | `profilePersonLink` | 
+| `Trip_recNo` | `long` |  | `profile` | 
+| `Trip_tagRecNo` | `long` |  | `profile` | 
+| `Trip_tagName` | `string` | 64 | `profile` | 
+| `Trip_tagValue` | `string` | 1024 | `profile` | 
+| `Trip_tags` | `string` |  | `profile` | 
+| `Trip_createDateTime` | `DateTimeOffset` |  | `profile` | 
+| `Trip_lastModifiedDateTime` | `DateTimeOffset` |  | `profile` | 
+| `Trip_name` | `string` | 256 | `profile` | 
+| `Trip_startDateTime` | `DateTime` |  | `profile` | 
+| `Trip_startDateTargetTravelDate` | `DateTime` |  | `profile` | 
+| `Trip_endDateTime` | `DateTime` |  | `profile` | 
+| `Trip_targetTravelDate` | `Date` |  | `profile` | 
+| `Trip_clientProfileRecNo` | `long` |  | `profile` | 
+| `Trip_clientProfileName` | `string` | 256 | `profile` | 
+| `Trip_clientProfileInfoName` | `string` | 256 | `profile` | 
+| `Trip_advisorProfileRecNo` | `long` |  | `profile` | 
+| `Trip_advisorProfileName` | `string` | 256 | `profile` | 
+| `Trip_advisorProfileId` | `string` | 32 | `profile` | 
+| `Trip_remarks` | `string` | 256 | `profile` | TripSearch.Remarks column deprecated
+| `Trip_advisorRemarks` | `string` | 256 | `profile` | TripSearch.AdvisorRemarks column deprecated
+| `Trip_cancelled` | `bool` |  | `profile` | 
+| `Trip_destinations` | `string` |  | `profile` | 
+| `Trip_destinationRecNo` | `long` |  | `profile` | 
+| `Trip_destinationName` | `string` | 64 | `profile` | 
+| `Trip_destinationRegionRecNo` | `long` |  | `profile` | 
+| `Trip_destinationRegionName` | `string` | 64 | `profile` | 
+| `Trip_branchRecNo` | `long` |  | `profile` | 
+| `Trip_branchName` | `string` | 64 | `profile` | 
+| `Trip_tripRecordLocator` | `string` | 32 | `profile` | 
+| `Trip_visibility` | `short` |  | `profile` | 
+| `Trip_tripTotalFare` | `long` |  | `profile` | 
+| `Trip_tripCommissionAmount` | `long` |  | `profile` | 
+| `Trip_tripClientBalance` | `long` |  | `profile` | 
+| `Trip_tripInternalRemarks` | `string` |  | `profile` | 
+| `Trip_reservationRecNo` | `long` |  | `profile` | 
+| `Trip_reservationTagRecNo` | `long` |  | `profile` | 
+| `Trip_reservationTagName` | `string` | 64 | `profile` | 
+| `Trip_reservationTagValue` | `string` | 1024 | `profile` | 
+| `Trip_reservationTags` | `string` |  | `profile` | 
+| `Trip_reservationSupplierProfileRecNo` | `long` |  | `profile` | 
+| `Trip_reservationSupplierProfileName` | `string` | 256 | `profile` | 
+| `Trip_reservationSupplierProfileInfoName` | `string` | 256 | `profile` | 
+| `Trip_reservationCommisionTriggerIndex` | `short` |  | `profile` | BookingDate = 1, DepartDate = 2, ReturnDate = 3, FinalPayDate = 4
+| `Trip_reservationCommisionTriggerDaysOffset` | `short` |  | `profile` | 
+| `Trip_reservationClientBalance` | `long` |  | `profile` | 
+| `Trip_reservationSupplierBalance` | `long` |  | `profile` | 
+| `Trip_reservationTrackClientPayments` | `bool` |  | `profile` | 
+| `Trip_reservationStatus` | `short` |  | `profile` | Pending = 1, Confirmed = 2, Cancelled = 3, Voided = 4
+| `Trip_reservationTravelCategoryRecNo` | `short` |  | `profile` | Air = 1, Hotel = 2, Car = 3, Cruise = 4, Tour = 5, Rail = 6, Transfer = 7, Insurance = 8, ServiceFee = 9, Excursion = 10, ClientVoucher = 11, GiftCertificate = 12, SupplierVoucher = 13, Misc = 99
+| `Trip_reservationTravelCategoryName` | `string` | 32 | `profile` | 
+| `Trip_reservationTravelSubCategoryRecNo` | `long` |  | `profile` | 
+| `Trip_reservationTravelSubCategoryName` | `string` | 64 | `profile` | 
+| `Trip_reservationTotalFare` | `long` |  | `profile` | 
+| `Trip_reservationCommissionAmount` | `long` |  | `profile` | 
+| `Trip_reservationCommissionRate` | `short` |  | `profile` | Percentage values have an implied 2 digits after the decimal point. A value of 25% is represented as 2500
+| `Trip_reservationBaseFare` | `long` |  | `profile` | 
+| `Trip_reservationTaxAmount` | `long` |  | `profile` | 
+| `Trip_reservationHighFare` | `long` |  | `profile` | 
+| `Trip_reservationLowFare` | `long` |  | `profile` | 
+| `Trip_reservationBookDateTime` | `DateTime` |  | `profile` | 
+| `Trip_reservationStartDateTime` | `DateTime` |  | `profile` | 
+| `Trip_reservationEndDateTime` | `DateTime` |  | `profile` | 
+| `Trip_reservationConfirmationNo` | `string` | 64 | `profile` | 
+| `Trip_reservationGroupBookingNumber` | `string` | 16 | `profile` | 
+| `Trip_reservationRecordLocator` | `string` | 32 | `profile` | 
+| `Trip_reservationDepositRecNo` | `long` |  | `profile` | 
+| `Trip_reservationDepositDueDate` | `Date` |  | `profile` | Since reservations can now have multiple deposits, column will reflect earliest deposit that meets specified criteria
+| `Trip_reservationDepositDueAmount` | `long` |  | `profile` | Since reservations can now have multiple deposits, column will reflect earliest deposit that meets specified criteria
+| `Trip_reservationDepositCompleted` | `DateTimeOffset` |  | `profile` | 
+| `Trip_reservationFinalPayDueDate` | `Date` |  | `profile` | 
+| `Trip_reservationARCBSPNumber` | `int` |  | `profile` | 
+| `Trip_reservationProviderProfileRecNo` | `long` |  | `profile` | 
+| `Trip_reservationProviderProfileName` | `string` | 256 | `profile` | 
+| `Trip_reservationProviderProfileInfoName` | `string` | 256 | `profile` | 
+| `Trip_reservationTicketNo` | `long` |  | `profile` | 
+| `Trip_reservationEndingTicketNo` | `long` |  | `profile` | 
+| `Trip_reservationConfirmationNumber` | `string` | 64 | `profile` | TripSearch.ReservationConfirmationNumber column deprecated; use TripSearch.ReservationConfirmationNo instead
+| `Trip_reservationConfirmationTicketNo` | `string` | 64 | `profile` | 
+| `Trip_reservationConfirmedDateTime` | `DateTime` |  | `profile` | 
+| `Trip_reservationPromoId` | `string` | 256 | `profile` | 
+| `Trip_reservationSource` | `string` | 32 | `profile` | 
+| `Trip_reservationPrimaryTravelerRecNo` | `long` |  | `profile` | 
+| `Trip_reservationPrimaryTravelerName` | `string` | 256 | `profile` | 
+| `Trip_reservationTravelerName` | `string` |  | `profile` | 
+| `Trip_reservationTicketType` | `short` |  | `profile` | Normal = 1, ExchangeAddCollect = 2, ExchangeRefund = 3, CreditMemo = 4, DebitMemo = 5, TAAD = 6
+| `Trip_reservationOriginalTicketNo` | `long` |  | `profile` | 
+| `Trip_reservationCommissionDatePayable` | `Date` |  | `profile` | 
+| `Trip_reservationCreateDateTime` | `DateTimeOffset` |  | `profile` | 
+| `Trip_reservationLastModifiedDateTime` | `DateTimeOffset` |  | `profile` | 
+| `Trip_reservationMarkupDiscount` | `long` |  | `profile` | 
+| `Trip_reservationItineraryRemarks` | `string` |  | `profile` | ReservationItineraryRemarks column is being deprecated. Use ReservationRemarks instead.
+| `Trip_reservationRemarks` | `string` |  | `profile` | 
+| `Trip_reservationForeignCurrencyCode` | `string` | 3 | `profile` | 
+| `Trip_reservationForeignTotalFare` | `long` |  | `profile` | 
+| `Trip_reservationForeignCommissionAmount` | `long` |  | `profile` | 
+| `Trip_reservationForeignConversionRate` | `int` |  | `profile` | Percentage values have an implied 4 digits after the decimal point. A value of 0.2512 == 25.12% is represented as 251200
+| `Trip_reservationGstVatOnCommissionAmount` | `long` |  | `profile` | 
+| `Trip_reservationGstVatOnCommissionOverride` | `bool` |  | `profile` | 
+| `Trip_reservationGstVatOnCommissionRate` | `int` |  | `profile` | Percentage values have an implied 4 digits after the decimal point. A value of 0.2512 == 25.12% is represented as 251200
+| `Trip_reservationTotalGstVatTaxAmount` | `long` |  | `profile` | 
+| `Trip_reservationUnitDescription` | `string` |  | `profile` | 
+| `Trip_reservationNumberOfUnits` | `short` |  | `profile` | 
+| `Trip_tripActionRecNo` | `long` |  | `profile` | 
+| `Trip_tripActionItemTriggerIndex` | `short` |  | `profile` | FixedDate = 1, StartDate = 2, EndDate = 3, TargetTravelDate = 4, CreateDate = 5, EarliestBookingDate = 6, EarliestDepositDate = 7, EarliestFinalPayDate = 8
+| `Trip_tripActionItemDate` | `Date` |  | `profile` | 
+| `Trip_tripActionItemTriggerFixedDate` | `Date` |  | `profile` | 
+| `Trip_tripActionItemDescription` | `string` |  | `profile` | 
+| `Trip_tripActionItemCompleted` | `DateTimeOffset` |  | `profile` | 
+| `Trip_tripActionItemAssignedToAppUserRecNo` | `long` |  | `profile` | 
+| `Trip_tripActionItemAssignedToAppUserId` | `string` | 64 | `profile` | 
+| `Trip_reservationAdvisorRecNo` | `long` |  | `profile` | 
+| `Trip_reservationAdvisorProfileRecNo` | `long` |  | `profile` | 
+| `Trip_reservationAdvisorProfileName` | `string` | 256 | `profile` | 
+| `Trip_reservationAdvisorProfileId` | `string` | 32 | `profile` | 
+| `Trip_reservationAdvisorCommissionAmount` | `long` |  | `profile` | 
+| `Trip_reservationAdvisorCommissionRate` | `short` |  | `profile` | Percentage values have an implied 2 digits after the decimal point. A value of 25% is represented as 2500
+| `Trip_reservationAdvisorReconciliationRecNo` | `long` |  | `profile` | 
+| `Trip_reservationAdvisorReconciliationDate` | `Date` |  | `profile` | 
+| `Trip_reservationAdvisorDefaultCommissionRate` | `short` |  | `profile` | Percentage values have an implied 2 digits after the decimal point. A value of 25% is represented as 2500
+| `Trip_reservationAdvisorDefaultCommissionAmount` | `long` |  | `profile` | 
+| `Trip_reservationAccountingEntryRecNo` | `long` |  | `profile` | 
+| `Trip_reservationAccountingEntryCreateDate` | `Date` |  | `profile` | 
+| `Trip_reservationTravelerRecNo` | `long` |  | `profile` | 
+| `Trip_reservationAdvisorsDatePayable` | `Date` |  | `profile` | 
+| `Trip_tripPaymentAuthorizationRecNo` | `long` |  | `profile` | 
+| `Trip_tripPaymentAuthorizationStatus` | `short` |  | `profile` | Pending = 1, Authorized = 2, Expired = 3
+| `Trip_tripPaymentAuthorizationCreateDateTime` | `DateTimeOffset` |  | `profile` | 
+| `Trip_tripPaymentAuthorizationExpirationDateTime` | `DateTimeOffset` |  | `profile` | 
+| `Trip_reservationSupplierPaymentTotal` | `long` |  | `profile` | 
+| `Trip_reservationClientPaymentTotal` | `long` |  | `profile` | 
+| `Trip_tripDocumentAcknowledgementRecNo` | `long` |  | `profile` | 
+| `Trip_tripDocumentAcknowledgementStatus` | `short` |  | `profile` | Pending = 1, Acknowledged = 2, Expired = 3
+| `Trip_tripDocumentAcknowledgementCreateDateTime` | `DateTimeOffset` |  | `profile` | 
+| `Trip_tripDocumentAcknowledgementAcknowledgeByDateTime` | `DateTimeOffset` |  | `profile` | 
+| `Trip_tripDocumentAcknowledgementDocumentTemplateRecNo` | `long` |  | `profile` | 
+| `Trip_tripWarningMessages` | `string` |  | `profile` | 
+| `Trip_reservationWarningMessages` | `string` |  | `profile` | 
+| `Trip_reservationFareSavings` | `long` |  | `profile` | 
+| `Trip_reservationFareLoss` | `long` |  | `profile` | 
+| `Trip_reservationAirItinerary` | `string` | 128 | `profile` | 
+| `Trip_reservationAirIndicator` | `short` |  | `profile` | Domestic = 1, International = 2, Transborder = 3
 
 | Parameter | Type | Linked Column | Description |
 | --------- | ---- | ------------- | ----------- |
@@ -133,8 +318,8 @@ Permission Areas: AdvisorProfile, ClientProfile, OtherProfile, SupplierProfile
 | `activeStatus` | [`short<short>`] | `activeStatus` | Inactive = 0, Active = 1, Pending = 2
 | `clientBranchRecNo` | [`NumSearchParam`](NumSearchParam) | `clientBranchRecNo` | 
 | `personRecNo` | [`NumSearchParam`](NumSearchParam) |  | 
-| `personFirstName` | [`StringSearchParam`](StringSearchParam) |  | 
-| `personLastName` | [`StringSearchParam`](StringSearchParam) |  | 
+| `personFirstName` | [`StringSearchParam`](StringSearchParam) |  | Parameter personFirstName is deprecated, use personSearchParams.firstName instead.
+| `personLastName` | [`StringSearchParam`](StringSearchParam) |  | Parameter personLastName is deprecated, use personSearchParams.lastName instead.
 | `preferredSupplier` | `bool` | `preferredSupplier` | 
 | `street1` | [`StringSearchParam`](StringSearchParam) | `street1` | 
 | `city` | [`StringSearchParam`](StringSearchParam) | `city` | 
@@ -161,6 +346,7 @@ Permission Areas: AdvisorProfile, ClientProfile, OtherProfile, SupplierProfile
 | `clientTripSearchParams` | `TripSearchParams` |  | 
 | `supplierTripSearchParams` | `TripSearchParams` |  | 
 | `clientActivitySearchParams` | `ActivitySearchParams` |  | 
+| `personSearchParams` | `PersonSearchParams` |  | 
 
 | Status code | Description |
 | ----------- | ----------- |

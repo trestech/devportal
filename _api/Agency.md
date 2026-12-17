@@ -2,7 +2,7 @@
 layout: api_page
 title: "Agency"
 description: ""
-assembly_version: "1.8.4.7"
+assembly_version: "1.8.6.6"
 ---
 
 
@@ -43,7 +43,7 @@ assembly_version: "1.8.4.7"
 | `agency_recNo` | `int` |  | PKey, InsertOnly, FKey | `agencyAffiliationLink` | 
 | `affiliation_recNo` | `short` |  | PKey, Required | `agencyAffiliationLink` | Tres = 1, Signature = 2, AmEx = 6, EnsembleCanada = 7, EnsembleUS = 8, MART = 9, MAST = 10, TravelLeaders = 12, Virtuoso = 13, WESTA = 14, TravelSaversUS = 15, TravelSaversCanada = 16, Axus = 23, Grasp = 24, CTS = 25, Toggle = 26
 | `affiliationName` | `string` | 64 | ReadOnly | `agencyAffiliationLink` | 
-| `id` | `string` | 32 |  | `agencyAffiliationLink` | 
+| `id` | `string` | 128 |  | `agencyAffiliationLink` | 
 | `indexNo` | `short` |  |  | `agencyAffiliationLink` | 
 | `agencyAdvisorReconciliation ` | table |  |  | `agency` | 
 | `agency_recNo` | `int` |  | PKey, InsertOnly, FKey | `agencyAdvisorReconciliation` | 

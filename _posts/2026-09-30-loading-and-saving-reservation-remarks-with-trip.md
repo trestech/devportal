@@ -5,6 +5,8 @@ date: 2026-09-30 09:00:00 -0700
 description: "Migrate Trip integrations from itineraryRemarks and supplierRemarks to reservationRemarks entries, with rich text, display flags, and safe load/save examples."
 ---
 
+> **Update, December 16, 2026:** AppServer 1.8.6.6 retired the standalone `TripRemarks` and `ReservationRemarks` endpoints. The Trip load and save routes in this guide are now the only way to read or change reservation remarks. The reference link at the end of this guide now goes to the Trip reference. See [Tres API docs refresh: cross-area search columns and filters]({% post_url 2026-12-16-api-docs-refresh-cross-area-search-columns-and-filters %}).
+
 Reservation remarks are now a collection of entries on each reservation. If your integration loads or saves trips, replace the reservation's `itineraryRemarks` and `supplierRemarks` strings with its `reservationRemarks` array. Each entry has its own text, record ID, and display settings.
 
 This guide covers the reservation-remarks contract introduced in the 1.8.1 release family. Check your target environment's [Version]({{ '/api/Version.html' | relative_url }}) when migrating. The [TripSearch migration guide]({% post_url 2026-09-18-migrating-tripsearch-to-reservation-remarks %}) covers the separate search parameter and result-column changes.
@@ -151,4 +153,4 @@ This is an upgrade migration, not ongoing synchronization between old and new fi
 
 The `remarks` value supports rich text and can contain HTML. Preserve that markup when round-tripping data; use an appropriate safe renderer or text conversion when displaying it elsewhere. Saving a remark can also fail validation if it contains credit-card or CVV data, so keep payment data out of remark text.
 
-See the [Trip reference]({{ '/api/Trip.html' | relative_url }}) for the surrounding model and the [ReservationRemarks reference]({{ '/api/ReservationRemarks.html' | relative_url }}) for the entry fields.
+See the [Trip reference]({{ '/api/Trip.html' | relative_url }}) for the surrounding model and the `reservationRemarks` entry fields.

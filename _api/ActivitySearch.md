@@ -2,7 +2,7 @@
 layout: api_page
 title: "ActivitySearch"
 description: "Search activities based on filters"
-assembly_version: "1.8.4.7"
+assembly_version: "1.8.6.6"
 ---
 
 Search activities based on filters.

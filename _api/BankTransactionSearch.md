@@ -2,7 +2,7 @@
 layout: api_page
 title: "BankTransactionSearch"
 description: "Search bank transactions based on filters"
-assembly_version: "1.8.4.7"
+assembly_version: "1.8.6.6"
 ---
 
 Search bank transactions based on filters.

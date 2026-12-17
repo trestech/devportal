@@ -5,6 +5,8 @@ date: 2026-09-18 09:00:00 -0700
 description: "Prepare TripSearch integrations for reservationRemarks, including per-entry matching, internal remarks, and changes to the deprecated itinerary-remarks field."
 ---
 
+> **Update, December 16, 2026:** AppServer 1.8.6.6 retired the standalone `TripRemarks` and `ReservationRemarks` endpoints. Reservation remarks now load and save only as `reservationRemarks` rows inside a reservation, through [`Trip`]({{ '/api/Trip.html' | relative_url }}) or Client Trip Proposal. The TripSearch filter and column described here are unchanged. The reference link at the end of this article now goes to the Trip reference. See [Tres API docs refresh: cross-area search columns and filters]({% post_url 2026-12-16-api-docs-refresh-cross-area-search-columns-and-filters %}).
+
 If your integration filters or displays reservation itinerary remarks, the AppServer 1.8.1.5 development contract requires a migration to `reservationRemarks`. The change affects both the search parameter and the selected result column.
 
 Recorded QA covers the new filter and column in version 1.8.1.5. This article describes that development milestone; it does not establish production availability. Check your target environment's [Version]({{ '/api/Version.html' | relative_url }}) before changing a deployed integration.
@@ -55,6 +57,6 @@ The filter also operates on the stored text, including HTML tags. For example, t
 
 ## Check the contract you are adopting
 
-The portal's [TripSearch reference]({{ '/api/TripSearch.html' | relative_url }}) now describes the 1.8.1.5 contract. The [ReservationRemarks reference]({{ '/api/ReservationRemarks.html' | relative_url }}) documents the remark entries and their view options. A reference update does not establish that your target environment runs that version.
+The portal's [TripSearch reference]({{ '/api/TripSearch.html' | relative_url }}) now describes the 1.8.1.5 contract. The [Trip reference]({{ '/api/Trip.html' | relative_url }}) documents the remark entries and their view options. A reference update does not establish that your target environment runs that version.
 
 Before adopting the change, verify the target version, replace the old parameter and column names, and check representative positive, negative, and blank searches. Review any downstream client-facing output because the new column includes internal remarks as well.

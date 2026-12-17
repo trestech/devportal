@@ -5,6 +5,8 @@ date: 2026-10-29 11:30:00 -0700
 description: "The developer portal now reflects AppServer 1.8.4.7, including traveler and supplier-profile columns in trip search, client-profile card links, profile-search card columns, and a segment-level market share search."
 ---
 
+> **Update, December 16, 2026:** Production now runs AppServer 1.8.6.6, which includes everything in this post, the `SupplierProfile_*` trip search columns among them. The availability notes below describe production as of October 29. See [Tres API docs refresh: cross-area search columns and filters]({% post_url 2026-12-16-api-docs-refresh-cross-area-search-columns-and-filters %}) for what came after.
+
 The Tres Developer Portal now reflects the API documentation shipped with AppServer 1.8.4.7.
 
 As of October 29, staging reports 1.8.4.7 and production reports 1.8.3.6. Some of the changes below are not yet in production, and the supplier-profile trip search columns were added after the 1.8.4.7 build. Each section notes where a change first appears. Check your target environment's [Version]({{ '/api/Version.html' | relative_url }}) before relying on a new field.

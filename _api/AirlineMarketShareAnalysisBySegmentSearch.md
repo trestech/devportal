@@ -2,7 +2,7 @@
 layout: api_page
 title: "AirlineMarketShareAnalysisBySegmentSearch"
 description: ""
-assembly_version: "1.8.4.7"
+assembly_version: "1.8.6.6"
 ---
 
 
