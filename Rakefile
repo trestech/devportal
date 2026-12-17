@@ -83,6 +83,7 @@ task :import, :folder do |t, args|
       body = body.gsub(/\[`TripSearchParams`\]\(TripSearchParams\)/, '`TripSearchParams`')
       body = body.gsub(/\[`ProfileSearchParams`\]\(ProfileSearchParams\)/, '`ProfileSearchParams`')
       body = body.gsub(/\[`DestinationSearchParams`\]\(DestinationSearchParams\)/, '`DestinationSearchParams`')
+      body = body.gsub(/\[(`[A-Za-z]+SearchParams(?:\[\])?`)\]\([A-Za-z]+SearchParams\)/, '\1')
       body = body.gsub(/\[`EnumSearchParam<([a-zA-Z]+)>`\]\(EnumSearchParam\)/) do |_|
         match = Regexp.last_match
         v = match[1]

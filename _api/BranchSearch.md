@@ -2,7 +2,7 @@
 layout: api_page
 title: "BranchSearch"
 description: "Search branches based on filters"
-assembly_version: "1.8.4.7"
+assembly_version: "1.8.6.6"
 ---
 
 Search branches based on filters.

@@ -2,7 +2,7 @@
 layout: api_page
 title: "TripSearch"
 description: "TripSearch returns data for trips and reservations"
-assembly_version: "1.8.4.7"
+assembly_version: "1.8.6.6"
 ---
 
 TripSearch returns data for trips and reservations.
@@ -233,6 +233,7 @@ Permission Areas: Trip
 | `ClientProfile_cardExpDate` | `Date` |  | `card` | 
 | `ClientProfile_cardDescription` | `string` | 512 | `card` | 
 | `ClientProfile_nameOnCard` | `string` | 64 | `card` | 
+| `ClientProfile_personRecNo` | `long` |  | `trip` | 
 | `ClientPayment_recNo` | `long` |  | `trip` | 
 | `ClientPayment_tagRecNo` | `long` |  | `trip` | 
 | `ClientPayment_tagName` | `string` | 64 | `trip` | 
@@ -308,6 +309,7 @@ Permission Areas: Trip
 | `Traveler_actionItemAssignedToAppUserRecNo` | `long` |  | `trip` | 
 | `Traveler_actionItemAssignedToAppUserId` | `string` | 64 | `trip` | 
 | `Traveler_associatedProfileNames` | `string` |  | `trip` | 
+| `Traveler_associatedProfileRecNo` | `long` |  | `profilePersonLink` | 
 | `SupplierProfile_recNo` | `long` |  | `trip` | 
 | `SupplierProfile_tagRecNo` | `long` |  | `trip` | 
 | `SupplierProfile_tagName` | `string` | 64 | `trip` | 
@@ -384,6 +386,19 @@ Permission Areas: Trip
 | `SupplierProfile_cardExpDate` | `Date` |  | `card` | 
 | `SupplierProfile_cardDescription` | `string` | 512 | `card` | 
 | `SupplierProfile_nameOnCard` | `string` | 64 | `card` | 
+| `SupplierProfile_personRecNo` | `long` |  | `trip` | 
+| `Destination_recNo` | `long` |  | `trip` | 
+| `Destination_tagRecNo` | `long` |  | `trip` | 
+| `Destination_tagName` | `string` | 64 | `trip` | 
+| `Destination_tagValue` | `string` | 1024 | `trip` | 
+| `Destination_tags` | `string` |  | `trip` | 
+| `Destination_createDateTime` | `DateTimeOffset` |  | `trip` | 
+| `Destination_lastModifiedDateTime` | `DateTimeOffset` |  | `trip` | 
+| `Destination_name` | `string` | 64 | `trip` | 
+| `Destination_country` | `string` | 4 | `trip` | 
+| `Destination_regionRecNo` | `long` |  | `trip` | 
+| `Destination_regionName` | `string` | 64 | `trip` | 
+| `Destination_imageCount` | `short` |  | `trip` | 
 
 | Parameter | Type | Linked Column | Description |
 | --------- | ---- | ------------- | ----------- |
@@ -504,15 +519,15 @@ Permission Areas: Trip
 | `reservationTicketType` | `EnumSearchParam<TicketType>` | `reservationTicketType` | Normal = 1, ExchangeAddCollect = 2, ExchangeRefund = 3, CreditMemo = 4, DebitMemo = 5, TAAD = 6
 | `reservationAirIndicator` | `EnumSearchParam<AirIndicator>` | `reservationAirIndicator` | Domestic = 1, International = 2, Transborder = 3
 | `reservationTags` | `TagsSearchParams[]` |  | 
-| `includeParamSets` | [`TripSearchParams[]`](TripSearchParams) |  | 
-| `excludeParamSets` | [`TripSearchParams[]`](TripSearchParams) |  | 
+| `includeParamSets` | `TripSearchParams[]` |  | 
+| `excludeParamSets` | `TripSearchParams[]` |  | 
 | `clientProfileSearchParams` | `ProfileSearchParams` | `clientProfileRecNo` | 
 | `destinationSearchParams` | `DestinationSearchParams` | `destinationRecNo` | 
-| `reservationTravelerSearchParams` | [`PersonSearchParams`](PersonSearchParams) | `reservationTravelerRecNo` | 
+| `reservationTravelerSearchParams` | `PersonSearchParams` | `reservationTravelerRecNo` | 
 | `reservationAdvisorProfileSearchParams` | `ProfileSearchParams` | `reservationAdvisorProfileRecNo` | 
 | `reservationSupplierProfileSearchParams` | `ProfileSearchParams` | `reservationSupplierProfileRecNo` | 
 | `reservationProviderProfileSearchParams` | `ProfileSearchParams` | `reservationProviderProfileRecNo` | 
-| `reservationPaymentSearchParams` | [`PaymentSearchParams`](PaymentSearchParams) | `reservationRecNo` | 
+| `reservationPaymentSearchParams` | `PaymentSearchParams` | `reservationRecNo` | 
 | `excludeTripSearchParams` | `TripSearchParams` | `recNo` | 
 
 | Status code | Description |

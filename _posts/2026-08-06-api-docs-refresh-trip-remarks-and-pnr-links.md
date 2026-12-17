@@ -5,13 +5,15 @@ date: 2026-08-06 09:04:00 -0700
 description: "The developer portal now reflects AppServer 1.7.5.5, including trip remarks, profile PNR-entry relationships, expanded trip search data, and newly documented deprecations."
 ---
 
+> **Update, December 16, 2026:** AppServer 1.8.6.6 retired the standalone `TripRemarks` and `ReservationRemarks` endpoints. Trip remarks now load and save only as `tripRemarks` rows inside a [`Trip`]({{ '/api/Trip.html' | relative_url }}) or Client Trip Proposal. The link below now goes to the Trip reference, which documents those rows and their view options. See [Tres API docs refresh: cross-area search columns and filters]({% post_url 2026-12-16-api-docs-refresh-cross-area-search-columns-and-filters %}).
+
 The Tres Developer Portal now reflects the API documentation shipped with AppServer 1.7.5.5.
 
 This refresh adds a new trip remarks reference, documents profile-to-PNR relationships, expands trip and search data, and makes several deprecations and corrected data types visible to integrators.
 
 ## Trip remarks and trip data
 
-[`TripRemarks`]({{ '/api/TripRemarks.html' | relative_url }}) is now documented as a dedicated API resource, including the view options that control where each remark appears.
+[`TripRemarks`]({{ '/api/Trip.html' | relative_url }}) is now documented as a dedicated API resource, including the view options that control where each remark appears.
 
 The [`Trip`]({{ '/api/Trip.html' | relative_url }}) and [`TripSearch`]({{ '/api/TripSearch.html' | relative_url }}) references now cover additional remarks, warning, fare, ticket, itinerary, and profile-related data. Existing trip remark fields are also identified as deprecated where the dedicated remarks tables should be used instead.
 

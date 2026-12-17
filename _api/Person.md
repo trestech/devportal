@@ -2,7 +2,7 @@
 layout: api_page
 title: "Person"
 description: "Person provides methods to load and save person (traveler) data"
-assembly_version: "1.8.4.7"
+assembly_version: "1.8.6.6"
 ---
 
 Person provides methods to load and save person (traveler) data.
